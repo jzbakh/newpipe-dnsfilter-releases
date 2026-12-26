@@ -1,0 +1,22 @@
+{
+  "apps": [
+    {
+      "id": "org.schabi.newpipe",
+      "url": "https://github.com/jzbakh/newpipe-dnsfilter-releases",
+      "author": "jzbakh",
+      "name": "NewPipe",
+      "preferredApkIndex": 0,
+      "overrideSource": "GitHub",
+      "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"^NewPipe \",\"apkFilterRegEx\":\"NewPipe-.*-signed\\\\.apk\",\"versionExtractionRegEx\":\"[0-9]+(?:\\\\.[0-9]+)+\",\"matchGroupToUse\":\"0\"}"
+    },
+    {
+      "id": "dnsfilter.android",
+      "url": "https://github.com/jzbakh/newpipe-dnsfilter-releases",
+      "author": "jzbakh",
+      "name": "personalDNSfilter",
+      "preferredApkIndex": 0,
+      "overrideSource": "GitHub",
+      "additionalSettings": "{\"includePrereleases\":false,\"fallbackToOlderReleases\":true,\"filterReleaseTitlesByRegEx\":\"^personalDNSfilter \",\"apkFilterRegEx\":\"personalDNSfilter-.*-signed\\\\.apk\",\"versionExtractionRegEx\":\"[0-9]+(?:\\\\.[0-9]+)+\",\"matchGroupToUse\":\"0\"}"
+    }
+  ]
+}
